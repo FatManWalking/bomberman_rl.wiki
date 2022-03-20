@@ -11,4 +11,6 @@ Ideas for agent:
    * Turn Left/Right twice in a row is always invalid (simple)
    * Wall on left/right disables left/right move (harder)
    * Trying to lay a bomb while still having a active one is invalid
+
+https://de.wikipedia.org/wiki/Koordinatentransformation
  
